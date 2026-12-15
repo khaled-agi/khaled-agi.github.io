@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khaled · Business systems, data & AI</title>
+<meta name="description" content="Khaled: business systems and architecture, data and AI. Projects that turn public data into tools people use.">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="me" href="#top">Khaled</a>
+ <nav aria-label="Sections"><a href="#do">What I do</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+ <div class="wrap hero">
+  <img src="img/khaled.jpg" alt="Khaled" width="96" height="96">
+  <h1>Khaled</h1>
+  <p class="tag">I design how <b>business systems, data and AI</b> fit together, then build the tools that show it working.</p>
+  <div class="now"><i aria-hidden="true"></i>Business systems · Data · AI</div>
+  <div class="links">
+   <a class="btn pri" href="#work">See the work ↓</a>
+   <a class="btn" href="https://github.com/khaled-agi" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+ </div>
+
+ <section id="do"><div class="wrap sec">
+  <div class="label">What I do</div>
+  <div>
+   <div class="do">
+    <div class="lead"><h3>Business systems &amp; architecture</h3><p>Turning how a business actually works into systems that fit: requirements, process maps, integrations and the architecture that ties them together.</p>
+     <div class="tags"><span>Business requirements</span><span>Process mapping</span><span>Solution architecture</span><span>Systems integration</span><span>APIs &amp; data flows</span><span>Data modelling</span></div></div>
+    <div><h3>Data &amp; AI</h3><p>Pipelines, models, dashboards and LLM tools that people use every day, not just in a demo.</p>
+     <div class="tags"><span>Python</span><span>SQL</span><span>SAS</span><span>R</span><span>Power BI</span><span>LLM pipelines</span><span>Optimization</span></div></div>
+    <div><h3>Financial crime &amp; compliance</h3><p>Anti-money-laundering, fraud and model-monitoring work: the data side of keeping financial systems honest.</p>
+     <div class="tags"><span>AML rule tuning</span><span>Fraud analytics</span><span>Model monitoring</span><span>Regulatory data</span><span>Crypto investigation</span></div></div>
+   </div>
+   <div class="approach" aria-label="How I work">
+    <div><b>01 UNDERSTAND</b>How the business runs: process, people, rules and pain points.</div>
+    <div><b>02 DESIGN</b>The architecture: systems, data flows and integration points.</div>
+    <div><b>03 BUILD</b>Pipelines, apps and automation that connect it all.</div>
+    <div><b>04 PROVE</b>Tests, monitoring and numbers that show it works.</div>
+   </div>
+  </div>
+ </div></section>
+
+ <section id="work"><div class="wrap sec">
+  <div class="label">Selected work</div>
+  <div>
+   <p class="mute" style="margin:0 0 20px;max-width:36em">Built in my own time from public data. Each one is an architecture as much as a website: sources, pipelines, storage, interface and tests.</p>
+   <div class="work">
+    <article class="proj">
+     <div>
+      <h3>Signal North</h3>
+      <p class="one">Financial crime, in context. Fraud reports, news and regulator actions joined into 13 patterns, with what’s rising, where it repeats and what compliance teams can do.</p>
+      <div class="flow-l">Architecture</div>
+      <div class="flow"><span>40+ regulator, news &amp; fraud-centre sources</span><i>→</i><span>Scheduled collectors</span><i>→</i><span>Analysis layer</span><i>→</i><span>Static site + CSV exports</span></div>
+      <div class="go"><a href="https://khaled-agi.github.io/Signal-North/" target="_blank" rel="noopener">Open live ↗</a><a href="https://github.com/khaled-agi/Signal-North" target="_blank" rel="noopener">Code ↗</a></div>
+     </div>
+     <img src="img/signal.jpg" alt="Signal North pattern page" loading="lazy">
+    </article>
+    <article class="proj">
+     <div>
+      <h3>Price Tag Canada</h3>
+      <p class="one">What inflation really means for your wallet: 26 years of Statistics Canada prices, and a monthly bill you can compare with similar households.</p>
+      <div class="flow-l">Architecture</div>
+      <div class="flow"><span>Statistics Canada APIs</span><i>→</i><span>Python build scripts</span><i>→</i><span>Data compiled into one page</span><i>→</i><span>GitHub Pages</span><i>→</i><span>~150 browser tests</span></div>
+      <div class="go"><a href="https://khaled-agi.github.io/price-tag-canada/" target="_blank" rel="noopener">Open live ↗</a><a href="https://github.com/khaled-agi/price-tag-canada" target="_blank" rel="noopener">Code ↗</a></div>
+     </div>
+     <img src="img/pricetag.jpg" alt="Price Tag Canada" loading="lazy">
+    </article>
+    <article class="proj">
+     <div>
+      <h3>Canada Power Map</h3>
+      <p class="one">Where does your power come from? A bilingual map tracing the plants and lines behind any postal code, with live outages from 17 utilities.</p>
+      <div class="flow-l">Architecture</div>
+      <div class="flow"><span>Utility outage feeds + open grid data</span><i>→</i><span>Python pipeline</span><i>→</i><span>Compact JSON</span><i>→</i><span>TypeScript canvas map</span><i>→</i><span>Live refresh every 15 min</span></div>
+      <div class="go"><a href="https://khaled-agi.github.io/canada-power-map/" target="_blank" rel="noopener">Open live ↗</a><a href="https://github.com/khaled-agi/canada-power-map" target="_blank" rel="noopener">Code ↗</a></div>
+     </div>
+     <img src="img/power.jpg" alt="Canada Power Map" loading="lazy">
+    </article>
+   </div>
+  </div>
+ </div></section>
+
+ <section id="contact" class="contact"><div class="wrap sec">
+  <div class="label">Contact</div>
+  <div>
+   <h2 class="big">Have a system that doesn’t quite fit the business? Let’s talk.</h2>
+   <div class="links">
+    <a class="btn pri" href="https://github.com/khaled-agi" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="btn" href="https://x.com/khaled_agi" target="_blank" rel="noopener">X ↗</a>
+   </div>
+  </div>
+ </div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Khaled</span><span>Plain HTML &amp; CSS on <a href="https://github.com/khaled-agi/khaled-agi.github.io">GitHub Pages</a></span></div></footer>
+</body>
+</html>
